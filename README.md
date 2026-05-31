@@ -1,6 +1,6 @@
 # Pharmacy Database Login and Dashboard
 
-Pharmacy Database Login and Dashboard is a C# Windows Forms desktop application connected to a SQL Server database. The project includes a login interface, password reset flow, manager dashboard, SQL schema/sample data, database connection/query handling, and custom validation/error dialogs.
+Pharmacy Database Login and Dashboard is a C# Windows Forms desktop application, linked with a SQL Server database. The project includes a login interface, password reset flow, manager dashboard, SQL schema/sample data, database connection/query handling, custom validation/error dialogs.
 
 ## Preview
 
@@ -10,7 +10,7 @@ The login screen allows a user to enter account credentials and access the dashb
 
 ![Pharmacy manager dashboard](public/images/projects/pharmacy-database-login-and-dashboard/pharmacy-manager-dashboard.png)
 
-The manager dashboard shows customer and pharmacist counts, product status visualization, sales chart area, date/time display, and navigation tabs for products, pharmacists, suppliers, and reports.
+The manager dashboard shows customer and pharmacist counts, product status visualization, sales chart area, and navigation tabs for products, pharmacists, suppliers, and reports.
 
 ![Pharmacy manager dashboard account menu](public/images/projects/pharmacy-database-login-and-dashboard/pharmacy-manager-dashboard-account-menu.png)
 
@@ -74,7 +74,7 @@ SQL query execution errors are handled through a separate dialog.
 
 ## Technical Overview
 
-The project is implemented in C# using Windows Forms. The GUI is divided into separate forms for login, password reset, new password entry, manager dashboard, success messages, and error dialogs.
+The project is created in C# and Windows Forms. The GUI consists of separate forms for login, password reset, new password entry, manager dashboard, success messages and error dialogs.
 
 Database access is handled through `DatabaseManager`, while `Controller` provides higher-level methods used by the interface. The SQL script creates the main database tables used by the application:
 
@@ -113,6 +113,6 @@ staff_demo / demo123
 
 ## Limitations
 
-The project focuses on the login, password-reset, manager-dashboard, database-query, and validation-dialog parts of a pharmacy database interface. The dashboard contains navigation buttons for products, pharmacists, suppliers, and reports, but those sections were not completed as full management modules.
+- The project deals with the login, password-reset, manager-dashboard, database-query and validation-dialog parts of a pharmacy database interface. The dashboard has navigation buttons for products, pharmacists, suppliers and reports. However, these were not developed as proper management modules.
 
-The application depends on Windows Forms and SQL Server, so it is intended to run on Windows with Visual Studio and a local SQL Server setup.
+- The application depends on Windows Forms and SQL Server, so it is intended to run on Windows with Visual Studio and a local SQL Server setup.
